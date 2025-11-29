@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="head">heading</h1>
+    <br>
+    <input type="text" id="num1" placeholder="enter your first number">
+    <br>
+    <input type="text" id="num2" placeholder="enter your second number">
+    <br>
+    <button id="btn" onclick="addNumber()">sum</button>
+
+    <!-- Added output element -->
+    <h2 id="output"></h2>
+</body>
+<script>
+    let head = document.getElementById('head')
+
+    function addNumber(){
+        let numOne = document.getElementById('num1').value
+        console.log(numOne)
+
+        let numTwo = document.getElementById('num2').value   // fixed spelling
+        console.log(numTwo)
+
+        // Convert to numbers
+        numOne = Number(numOne)
+        numTwo = Number(numTwo)
+
+        console.log(numOne + numTwo)
+
+        let output = document.getElementById('output')  // corrected
+        output.innerHTML = numOne + numTwo
+    }
+</script>
+</html>
